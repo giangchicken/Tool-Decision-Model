@@ -1,0 +1,12 @@
+.venv-win/
+tmp/
+models/
+unsloth_compiled_cache/
+dataset/
+backups/
+.claude/
+docs/
+
+# Python build artifacts
+__pycache__/
+*.pyc

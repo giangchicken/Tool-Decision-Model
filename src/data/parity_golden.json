@@ -1,0 +1,1475 @@
+{
+ "note": "frozen from original label_audit.build_texts + augment_names.catalog before the Phase-3 migration; independent regression reference for dataset_gemma4 --demo",
+ "stop_ids": [
+  1,
+  106
+ ],
+ "files": {
+  "fc_train_final.json": [
+   {
+    "full_sha": "c527b9aff9031bb7f1f30334070fceee7bac82625cff4c2bd3f28e1825635e8e",
+    "prompt_sha": "ef9ced10700d9057669002b9637bf8c02ad44488705e2003bc578543f9945950",
+    "label": [
+     "verify_email"
+    ],
+    "catalog": [
+     "get_temperature",
+     "calculate_roots",
+     "read_text_file",
+     "search_songs",
+     "verify_email"
+    ]
+   },
+   {
+    "full_sha": "0e38c42835ea6c629199e4fcfbc1ee265cc24ce3cdec054e0c9588777c94915c",
+    "prompt_sha": "d8376d64618474ec8c3af44fe5b88c48748486b317ecfe7f9f47958622dc6e17",
+    "label": [],
+    "catalog": [
+     "GeneratePasswordStrengthReport",
+     "GetCityPopulation"
+    ]
+   },
+   {
+    "full_sha": "1852bc58da2f73fcd6fe3b62d71c63e5f4d7905fd64e2266978167343279f5c9",
+    "prompt_sha": "d0b6f9dbfdabcaa482558f7834c132d59417f51e29f59b0111aa5b422996d06c",
+    "label": [
+     "checkVisaRequirements"
+    ],
+    "catalog": [
+     "generateRandomNumberSequence",
+     "calculateCarLoanPayment",
+     "checkVisaRequirements",
+     "generateRandomDate",
+     "convertcurrency"
+    ]
+   },
+   {
+    "full_sha": "8a35f0f1862683dc9f3af52254864e651a9f913a25adb3ac3c8b39b95e113563",
+    "prompt_sha": "3e5ea23f5c3dd4840dff7c40272c8d99eac21e6dc726f7001a8957c3210f4db9",
+    "label": [
+     "FIND_WORD_SYNONYMS_A60"
+    ],
+    "catalog": [
+     "FIND_NEAREST_PHARMACY_CC1",
+     "FIND_WORD_SYNONYMS_A60"
+    ]
+   },
+   {
+    "full_sha": "cc100c749a23c19067c98428bf76dde2d2fd2101ec0cbf50739b750fe179b2f4",
+    "prompt_sha": "aba3efa3a8dadefe5b7bd0209a5a78d9dcc329e63f83de1ded489bc0289172bf",
+    "label": [],
+    "catalog": [
+     "find_nearest_pizza_place",
+     "get_song_recommendation",
+     "retrieve_contact_info"
+    ]
+   },
+   {
+    "full_sha": "d5a75a4dd9ef436b439dfca38deb00542617f3c7867f1e03e4f1116b969f578d",
+    "prompt_sha": "fe9e44ca8bf48ac59837a83c5ecd5755fda8c498e82dec0b92380aa325a2eb99",
+    "label": [],
+    "catalog": [
+     "GenerateRandomNumberSequence",
+     "CalculateCarLoanPayment",
+     "CheckVisaRequirements",
+     "GenerateRandomDate",
+     "Convertcurrency"
+    ]
+   },
+   {
+    "full_sha": "aa9691280c4974fb8cf5d2de5c2768439811793c7289ce752d5b4bfb9b0026c2",
+    "prompt_sha": "07b5c24032787425c8b07b1ec7f85f6e2a5f115a83b54961eec328019f48f424",
+    "label": [
+     "svc_generatePasswordStrengthReport"
+    ],
+    "catalog": [
+     "svc_generatePasswordStrengthReport",
+     "svc_getCityPopulation"
+    ]
+   },
+   {
+    "full_sha": "eb9499a5c3e580b0c5dd583d8403d22a7adfa6c40b102bf1f0ec4b0ccb76f59b",
+    "prompt_sha": "e8b4bb259779f43afb1e76e0c61e89294737d371c569eb914dfd74a8cd37c585",
+    "label": [
+     "fn_find_nearest_pharmacy"
+    ],
+    "catalog": [
+     "fn_find_nearest_pharmacy",
+     "fn_find_word_synonyms"
+    ]
+   },
+   {
+    "full_sha": "8f79f0995cfafbf87e9969388156bcae6467b3c41024d43a6f7ce9fba026e963",
+    "prompt_sha": "6358762e52f146c25dca8b6fd09bb1cb8ba47bae85243ad90069378d4a87f6af",
+    "label": [
+     "RetrieveContactInfo"
+    ],
+    "catalog": [
+     "FindNearestPizzaPlace",
+     "GetSongRecommendation",
+     "RetrieveContactInfo"
+    ]
+   },
+   {
+    "full_sha": "15da954b18f7a8f49f27f120687e8b424f7f1c9c5fa203fc0155e32190254a40",
+    "prompt_sha": "f18113cc1c8a3c84561f83e474213731acc845877a8f0883df5ad42b90474b9b",
+    "label": [
+     "calculate_car_loan_payment"
+    ],
+    "catalog": [
+     "generate_random_number_sequence",
+     "calculate_car_loan_payment",
+     "check_visa_requirements",
+     "generate_random_date",
+     "convertCurrency"
+    ]
+   },
+   {
+    "full_sha": "c1d0014dab98ab48ebab78d77d4063d5f7ec641320605c6e60451fe21782186c",
+    "prompt_sha": "f10f7b791f4f058118f7217ad30adefa3f0fd326af055d92c68d20ee07cdb0d3",
+    "label": [],
+    "catalog": [
+     "find_nearest_pharmacy",
+     "find_word_synonyms"
+    ]
+   },
+   {
+    "full_sha": "dc84961b51321815c3ac9e953334749d02396feff6f040587da4185ad66d82cc",
+    "prompt_sha": "d99f04c092cfa0e749c967376f49d9a746886ab80afda82c3aade07ada4cc96a",
+    "label": [],
+    "catalog": [
+     "get_temperature",
+     "calculate_roots",
+     "read_text_file",
+     "search_songs",
+     "verify_email"
+    ]
+   },
+   {
+    "full_sha": "45c3be151e2ad81ae4faddd80a773acaf9bfbdd02309d3b072775fdea886f3bb",
+    "prompt_sha": "46d86001c2cb1bf04c1a6af0ecd918945e4ede926151cdf22b1a915a4524913d",
+    "label": [
+     "TOOL_get_city_population"
+    ],
+    "catalog": [
+     "TOOL_generate_password_strength_report",
+     "TOOL_get_city_population"
+    ]
+   },
+   {
+    "full_sha": "857f7e6e7eb4b66537bd675325fd4d207e3c3b720e62d8d89692cd84d49205c6",
+    "prompt_sha": "b9d5c3b5e89d3b7d26b98746fc31ae8ec873e9d8298887ddb6ac189f182bde8e",
+    "label": [],
+    "catalog": [
+     "generate_password_reset_token",
+     "check_website_availability",
+     "create_account",
+     "get_news"
+    ]
+   },
+   {
+    "full_sha": "6d49cf1e96dc3d8bde7b15afc03223d5b156f368bf6fe422f23491aa39f940ae",
+    "prompt_sha": "687215390d7c7a31ef05da6caef77d83c716ad028ebd32b04041da70ab460c55",
+    "label": [
+     "CREATE_PASSWORD_HASH"
+    ],
+    "catalog": [
+     "CREATE_PASSWORD_HASH",
+     "GET_EARTHQUAKE_DATA",
+     "GET_RANDOM_DOG_FACT",
+     "CALCULATE_TIPS"
+    ]
+   },
+   {
+    "full_sha": "b083c89cc7a57af0169e672d927826a570c395d81f93243f0631c2d2a7e5f242",
+    "prompt_sha": "c4ad4e1d12ebd8c86f337931c239703da91dc5164c8843f3991dce4cd4a5584c",
+    "label": [
+     "TOOL_get_news"
+    ],
+    "catalog": [
+     "TOOL_generate_password_reset_token",
+     "TOOL_check_website_availability",
+     "TOOL_create_account",
+     "TOOL_get_news"
+    ]
+   },
+   {
+    "full_sha": "252ef5b957ce1a9ca4a8b9e4c03df7cbcd311487ff485b8391a4ef45a387ed5c",
+    "prompt_sha": "a57a015634ca7e97677352b3e7fb024c0b5bc87cb8925625909cad00da734685",
+    "label": [],
+    "catalog": [
+     "CREATE_PASSWORD_HASH_2D0",
+     "GET_EARTHQUAKE_DATA_2EE",
+     "GET_RANDOM_DOG_FACT_B7D",
+     "CALCULATE_TIPS_C27"
+    ]
+   },
+   {
+    "full_sha": "a1eb3be4c8d1f146b615c109c99bb1c950112563e71c6f439800c9c148e84f64",
+    "prompt_sha": "ec06039b4de8273ca4e462fd747ef55ef8421799bc54531ed9618938d09471b6",
+    "label": [
+     "RetrieveContactInfo"
+    ],
+    "catalog": [
+     "FindNearestPizzaPlace",
+     "GetSongRecommendation",
+     "RetrieveContactInfo"
+    ]
+   },
+   {
+    "full_sha": "f62916257411603c52e427a13ffa9743a054eb60b4629f1d78d43ec1e7ee94e3",
+    "prompt_sha": "9114067f9b04b5c0b06babf1d174641ac45d06ccf2378f0a0ae1de0ac92bed52",
+    "label": [
+     "TOOL_calculate_tips"
+    ],
+    "catalog": [
+     "TOOL_create_password_hash",
+     "TOOL_get_random_dog_fact",
+     "TOOL_get_earthquake_data",
+     "TOOL_calculate_tips"
+    ]
+   },
+   {
+    "full_sha": "6b3d1a7faba3a4cceaff0dc39031417ab9801757e002bd16989422950ca9f30f",
+    "prompt_sha": "cec78d74cbc53f8ce0a4cf9596dd7f74abc77bd58ebe46fe3785b59d1f289263",
+    "label": [
+     "check_website_availability"
+    ],
+    "catalog": [
+     "generate_password_reset_token",
+     "check_website_availability",
+     "create_account",
+     "get_news"
+    ]
+   },
+   {
+    "full_sha": "c3bfa3fb7dff66b26cea1cc3c1f6e16ee34b312004889e10d2f293d85e24f6d1",
+    "prompt_sha": "96ab8ec406723bd816bdfd7b13e4ffffaa164b61c11ecf59a5fef7f221bfd339",
+    "label": [
+     "svc_generatePasswordStrengthReport"
+    ],
+    "catalog": [
+     "svc_generatePasswordStrengthReport",
+     "svc_calculateDiscountPercentage",
+     "svc_registerUser"
+    ]
+   },
+   {
+    "full_sha": "950d7ce2528e8037c91eccc4043d7836676328c679ce0bf8ef08b41f60c2a3c0",
+    "prompt_sha": "76b2ae49084f7b764c315a1243ae42af31295aa2878ad7f739a1a42c7bd5eedb",
+    "label": [
+     "fn_get_location_coordinates"
+    ],
+    "catalog": [
+     "fn_get_location_coordinates",
+     "fn_track_fitness_progress",
+     "fn_get_movie_information",
+     "fn_search_music"
+    ]
+   },
+   {
+    "full_sha": "d2155f2c154005a5d2ebf595baa5cb3ad4e1f32e909be3ab5ea6ab803d799f6a",
+    "prompt_sha": "2db5b9bfeef63aeb6800832891801ecba90c1e6bb2ea62f5b7f9d0fc497a1435",
+    "label": [
+     "svc_calculateDeliveryCost"
+    ],
+    "catalog": [
+     "svc_calculateDeliveryCost",
+     "svc_searchOnlineStore",
+     "svc_computeFibonacci",
+     "svc_createToDoList",
+     "svc_analyzeStock"
+    ]
+   },
+   {
+    "full_sha": "ce9d7a987253258bc57907366a2d250d8245c8a8bffb704919dce324632548e0",
+    "prompt_sha": "4638c14cdc5f66ce7dfe7b380ff64dca8ac678ef1b5675428e760a43599f2bfa",
+    "label": [
+     "svc_getLocationCoordinates"
+    ],
+    "catalog": [
+     "svc_getLocationCoordinates",
+     "svc_trackFitnessProgress",
+     "svc_getMovieInformation",
+     "svc_searchMusic"
+    ]
+   },
+   {
+    "full_sha": "4d3726a4f5d6bcffd37a82af07b07e664986950ab24b04dc59d4db908995f91e",
+    "prompt_sha": "c9ccf49c4ffbbe4566f80b5a3d65e6c82184bd39f06347563d9de5b7c0399f99",
+    "label": [],
+    "catalog": [
+     "get_location_coordinates",
+     "track_fitness_progress",
+     "get_movie_information",
+     "search_music"
+    ]
+   },
+   {
+    "full_sha": "efc43a79b71719a252c48b48073047bef2ba9a5b1a4556798054f0a3fef981b2",
+    "prompt_sha": "ba9521d97740f1af9eda8eaf66ed78ab3a5c97adcca2deb2447c2603dd4b1e95",
+    "label": [],
+    "catalog": [
+     "generate_password_strength_report",
+     "calculate_discount_percentage",
+     "register_user"
+    ]
+   },
+   {
+    "full_sha": "3f94230d11ec7448e8efb57ece2c22b667d53ae549d82dd3076276184e13fd3d",
+    "prompt_sha": "03afd8a6d58372dd0932d6593ebe621a6e1f7fac0df039bdf33062a647a7f541",
+    "label": [],
+    "catalog": [
+     "CALCULATE_DELIVERY_COST",
+     "SEARCH_ONLINE_STORE",
+     "CREATE_TO_DO_LIST",
+     "COMPUTE_FIBONACCI",
+     "ANALYZE_STOCK"
+    ]
+   },
+   {
+    "full_sha": "1064cdc03728e96d10eacb7a196cfa2f0f21363ae3bdb19316f7ef1a1db23e4c",
+    "prompt_sha": "da7c58d4317bb560fdeeed05a9ed6cdeab901cd7cf093febb3810f8d9f24a520",
+    "label": [
+     "GeneratePasswordStrengthReport"
+    ],
+    "catalog": [
+     "GeneratePasswordStrengthReport",
+     "CalculateDiscountPercentage",
+     "RegisterUser"
+    ]
+   },
+   {
+    "full_sha": "fbedaa913c312fcc8dab934f9a4945998831eb1ebd8a80f42c3f9eaa0a48e4fc",
+    "prompt_sha": "e3a24406842717f45b85587a6964b67eaa3a5547fa9c542e339b7cb8f43c74c0",
+    "label": [
+     "calculate_delivery_cost"
+    ],
+    "catalog": [
+     "calculate_delivery_cost",
+     "search_online_store",
+     "compute_fibonacci",
+     "create_to_do_list",
+     "analyze_stock"
+    ]
+   },
+   {
+    "full_sha": "0334d94e7b2b711b9d0381072c291b4abb48b0b8610ab293f691cc5fc8e73f66",
+    "prompt_sha": "c59b048494ed29d3b13d1ba94a417d81aebe2d4ce41ff07c55e886a45aede7a5",
+    "label": [],
+    "catalog": [
+     "svc_locateNearbyPlaces",
+     "svc_searchPlace",
+     "svc_getTime"
+    ]
+   },
+   {
+    "full_sha": "ad25934a59d548cedb89bb14c1d73c0800a45ebeaf5eef4c6c8934c46d8075ed",
+    "prompt_sha": "8310c597b1ee70d22e4addf50dfd8bb32551ddfb8a09c461375ad4a68fb8e6a6",
+    "label": [
+     "svc_identifyObjects"
+    ],
+    "catalog": [
+     "svc_calculateInterest",
+     "svc_getStockDetails",
+     "svc_identifyObjects",
+     "svc_getContactInfo",
+     "svc_executeProgram"
+    ]
+   },
+   {
+    "full_sha": "1e2689c3d5f5143c917349dc000d30ef99b75aa14474f33c73edab2a58704fa8",
+    "prompt_sha": "62836fe0978e17ac9007a93e7312fa66f41bcc5d800940fab93d53bec50d5a75",
+    "label": [
+     "search_place"
+    ],
+    "catalog": [
+     "locate_nearby_places",
+     "search_place",
+     "get_time"
+    ]
+   },
+   {
+    "full_sha": "ecf1e85a2a958d8dd74cd4c4a21fcbcfa21136fceb37e7ed0cc6fe3da187b3c4",
+    "prompt_sha": "c0fd1da645cfa96822b5f9994ffe88bc04b24e6c5805a8970f1db2300f7f0727",
+    "label": [],
+    "catalog": [
+     "calculate_discounted_price_range",
+     "find_movie_recommendations"
+    ]
+   },
+   {
+    "full_sha": "0eb157ce6249860bc34a426a5691178d883db1c506de59443cf387a58137dfc2",
+    "prompt_sha": "5f89abfb547d1672d79557d162aa3a0101b38d46237251111135681dadc48919",
+    "label": [
+     "get_time_f2a"
+    ],
+    "catalog": [
+     "locate_nearby_places_b91",
+     "search_place_8e0",
+     "get_time_f2a"
+    ]
+   },
+   {
+    "full_sha": "fa85cb26ffc4177f6fb8ff7a4f3922d3b21312b884c165f3d59040fb2ba8509e",
+    "prompt_sha": "710eba1225ace7ce0f3ecffd508e28f03fbf9d0732594ca0807d6dbcf87dad24",
+    "label": [
+     "svc_getTrafficConditions"
+    ],
+    "catalog": [
+     "svc_getTrafficConditions",
+     "svc_calculateTipShare",
+     "svc_deleteNote",
+     "svc_orderFood",
+     "svc_fetchNews"
+    ]
+   },
+   {
+    "full_sha": "780ce75b1de44bbcb47bcde083080321aded13815f47bb4d42fc0d4d5c82d497",
+    "prompt_sha": "6f3cfe015d9ae752999a747c8335c3296a9b6a520a773e7761936017c082354a",
+    "label": [],
+    "catalog": [
+     "CALCULATE_INTEREST_FB2",
+     "GET_STOCK_DETAILS_3FA",
+     "GET_CONTACT_INFO_4CC",
+     "IDENTIFY_OBJECTS_E0C",
+     "EXECUTE_PROGRAM_8D4"
+    ]
+   },
+   {
+    "full_sha": "81b5329671f50354ca213d6f9573133e4a3ad3a55cbb30e1cbb9cacecb87252d",
+    "prompt_sha": "b1a25ab9752333404c8915c6560b53e3e5294d478e88766d0f0a14f7160f194e",
+    "label": [
+     "IDENTIFY_OBJECTS_668"
+    ],
+    "catalog": [
+     "CALCULATE_INTEREST_644",
+     "GET_STOCK_DETAILS_D19",
+     "GET_CONTACT_INFO_E86",
+     "IDENTIFY_OBJECTS_668",
+     "EXECUTE_PROGRAM_913"
+    ]
+   },
+   {
+    "full_sha": "71342bc97917745b4303110854fe903bdf4b61b08599cb112070a6b9e4652b83",
+    "prompt_sha": "0e7580b9fb1f1aec187f1948abefc6f3438f810dc193e5e62702bf8dab13e59f",
+    "label": [],
+    "catalog": [
+     "VALIDATE_PASSWORD_STRENGTH_B92",
+     "CREATE_PASSWORD_HASH_053",
+     "CALCULATE_GPA_050",
+     "CALCULATETIP_D4B"
+    ]
+   },
+   {
+    "full_sha": "7c94eed94ffd4971d654aa73a1086944d3372a16698b8a4550124e7f2932b905",
+    "prompt_sha": "a0d4f8e83e6dc14bd66e6efd67a18f959c5a6ad1ea08c11417c3bc62b5bd12bc",
+    "label": [],
+    "catalog": [
+     "get_traffic_conditions",
+     "calculate_tip_share",
+     "delete_note",
+     "order_food",
+     "fetch_news"
+    ]
+   },
+   {
+    "full_sha": "8f1087284f97f8b44cacf091d24df6fc1219076a5c78e9b3e0cfc549f4b8c7e5",
+    "prompt_sha": "b0619ae4a11032d48b04e1bde374fa7226ef95b76585aa1ed30f204966333fb9",
+    "label": [
+     "get_traffic_conditions"
+    ],
+    "catalog": [
+     "get_traffic_conditions",
+     "calculate_tip_share",
+     "delete_note",
+     "order_food",
+     "fetch_news"
+    ]
+   },
+   {
+    "full_sha": "06c1c6d003021c004e7f0dbef80b3d6d8ad7f6b0b1780cab8fd3c975c4d4ccdc",
+    "prompt_sha": "69a9007a524994a39fe8c1fd811854dc3af811ef111c80bf1d29ea8d3de8dc09",
+    "label": [],
+    "catalog": [
+     "TOOL_get_sunrise_sunset_time",
+     "TOOL_generate_random_word",
+     "TOOL_get_stock_history",
+     "TOOL_generate_report",
+     "TOOL_generate_hash"
+    ]
+   },
+   {
+    "full_sha": "3a254c4fa0d608271a92226726340b926eccf26dd9d0219367da884ddea38dbc",
+    "prompt_sha": "0c6a11ed612321cbfa670f163e25044cc1b88fe9bfbce077dae55ae99c086022",
+    "label": [],
+    "catalog": [
+     "fn_search_songs"
+    ]
+   },
+   {
+    "full_sha": "d8211592b2ccbf23f0efbdd47399a49421844a694085bdd6fb620e8ada8169a2",
+    "prompt_sha": "9e14c1cabbe856aa002ea53966095d82e94cdbe5ef1f531216d39e7226216866",
+    "label": [
+     "SearchSongs"
+    ],
+    "catalog": [
+     "SearchSongs"
+    ]
+   },
+   {
+    "full_sha": "3cd94686551a7bef756fc946ffe7e330e890805a4d67f823544717b14da512a7",
+    "prompt_sha": "db56c6fff7b25c12692366e76169709cc9a09d17f07d2d2822b62e6c8de1f488",
+    "label": [
+     "fn_generate_random_word"
+    ],
+    "catalog": [
+     "fn_get_sunrise_sunset_time",
+     "fn_generate_random_word",
+     "fn_get_stock_history",
+     "fn_generate_report",
+     "fn_generate_hash"
+    ]
+   },
+   {
+    "full_sha": "eb351adc69f4d6dfb7d6451b8d60dd812f21b1a700cffa404c7c1551ea21ba16",
+    "prompt_sha": "965d043b153ecc73c52ba38a0d56667ee7d39e6ec4fb9469e78d6d12308482cc",
+    "label": [
+     "create_password_hash"
+    ],
+    "catalog": [
+     "validate_password_strength",
+     "create_password_hash",
+     "calculate_gpa",
+     "calculateTip"
+    ]
+   },
+   {
+    "full_sha": "e1cca3c0d54184c5a718b0111b1faaa079c56d1217a26cf7fc40b89a850f5a7a",
+    "prompt_sha": "4eeeb04b066cf0cbba73b9dc3d5d2a3b0f536b35c538c68e99c3d0e07d494e7d",
+    "label": [
+     "checkMovieShowtimes"
+    ],
+    "catalog": [
+     "checkMovieShowtimes",
+     "searchMovies_b25"
+    ]
+   },
+   {
+    "full_sha": "831d1f439d95cd74e4b7e00077d9fb76e089aafc0f93f9bf2701d3751405a476",
+    "prompt_sha": "c20c49e2d2330c5c4b533c045e3a3cbd20c16248263c30784782929be4e5f4ba",
+    "label": [
+     "search_songs"
+    ],
+    "catalog": [
+     "search_songs"
+    ]
+   },
+   {
+    "full_sha": "06cd3a288d323794b9be965e20b9469238a59e558f3ee9c4cd00a1c81924f0ec",
+    "prompt_sha": "e620e96e9a9b757ab1cb4be4297c70c310a67868815d82ba7fe2185071f4a7be",
+    "label": [],
+    "catalog": [
+     "svc_calculateDailyCalorieIntake",
+     "svc_calculateLoanAmortization",
+     "svc_generateEmailSignature",
+     "svc_analyzeTextLanguage"
+    ]
+   },
+   {
+    "full_sha": "b3b9fc89c2a7b0bb1c21b38a6e54f5fc5653ce751445f0aaaf4bda0fc07cfc68",
+    "prompt_sha": "f602825d56699aa97771bc422f41ce292d35765b1a94b7866c79da86a8fd472f",
+    "label": [
+     "generate_random_word_a33"
+    ],
+    "catalog": [
+     "get_sunrise_sunset_time_1a0",
+     "generate_random_word_a33",
+     "get_stock_history_60d",
+     "generate_report_158",
+     "generate_hash_f87"
+    ]
+   },
+   {
+    "full_sha": "2c777ba9cdfea73369c9a66f1982609b862d2e04397007f7abf47dfac526ed8d",
+    "prompt_sha": "4ed1ce4f46fd2472bde9f2b7c48e4f4fe69a43abecedf9c84a7f6937982641cd",
+    "label": [],
+    "catalog": [
+     "CALCULATE_CAR_FUEL_EFFICIENCY",
+     "FIND_CLOSEST_GAS_STATION",
+     "CHECK_WORD_DEFINITION",
+     "CALCULATE_BMI"
+    ]
+   },
+   {
+    "full_sha": "6db4317d4145e4581da894c623675e5df6ea4f97d4e7260f2fa4b334768c9cff",
+    "prompt_sha": "b3840ac2b7de4ed631ec04f23f64d0601910e1e329cd81d033297ac04b4384d9",
+    "label": [],
+    "catalog": [
+     "TOOL_calculate_seconds_difference"
+    ]
+   },
+   {
+    "full_sha": "a7ba526d9f8a03cb36299cc82aae8bf60bf13497df206779c88f6545c20d1fa2",
+    "prompt_sha": "bfb90645be2d5e16d9bf1035e960962f7fb9b74af34f84abd27aa1a11f82ea7b",
+    "label": [
+     "TOOL_calculate_seconds_difference"
+    ],
+    "catalog": [
+     "TOOL_calculate_seconds_difference"
+    ]
+   },
+   {
+    "full_sha": "fe1f8903e6bbf84650e83dbfa940fe206679a9c5677b5daf8ef9e26f1d3998a2",
+    "prompt_sha": "246956688b4570f26e2146095cb51f1288a967292ba7a3d0374136d8aabd16af",
+    "label": [
+     "calculate_seconds_difference_4fc"
+    ],
+    "catalog": [
+     "calculate_seconds_difference_4fc"
+    ]
+   },
+   {
+    "full_sha": "bd79745a509f42f7fd5201f2058ed69222d4c0fc6a240961dc966c44faf200dc",
+    "prompt_sha": "dbbd99a2621f9219bf76a3e9a8914f877af10043077b96dc045b493128c59259",
+    "label": [
+     "check_movie_showtimes"
+    ],
+    "catalog": [
+     "check_movie_showtimes",
+     "search_movies"
+    ]
+   },
+   {
+    "full_sha": "4af6204f8fa5348fd6cbb75ee6cebfa8909cb36ecf73533fd606c2f1352eb039",
+    "prompt_sha": "e0bcfa4ed25c421f433664a5d4990224668ef353985a3ef6e3be993a7db3b4f5",
+    "label": [],
+    "catalog": [
+     "get_sunrise_time",
+     "calculate_power"
+    ]
+   },
+   {
+    "full_sha": "39b16495aca0975a83dac3000f39d6e1cb74a7692b79fd42b090098131c72d10",
+    "prompt_sha": "72ad9b7f3d79165793927a218e29a7799b7cc2e34bedb9695c3858645e5a9a06",
+    "label": [
+     "get_bus_schedule"
+    ],
+    "catalog": [
+     "calculate_gas_mileage",
+     "calculate_shipping",
+     "capture_screenshot",
+     "analyze_sales_data",
+     "get_bus_schedule"
+    ]
+   },
+   {
+    "full_sha": "268b6f1a7ca31ab3d9603c751347293c05cbd7e82989473c6ba5f938e60d8a5a",
+    "prompt_sha": "24565f800633367d2e1e7f493152c027eff29834823d726c2b63b237bbe39ebe",
+    "label": [
+     "svc_getSunriseTime"
+    ],
+    "catalog": [
+     "svc_calculatePower",
+     "svc_getSunriseTime"
+    ]
+   },
+   {
+    "full_sha": "3bc208ad4c0513867d2d78a06bd8b227684992444be4fbb0df2360a8a76fdc8a",
+    "prompt_sha": "19641a6a28b0a50aa76ff8d2b6060fbcc7865e686d29189f80ec79eb7ce9f3ec",
+    "label": [],
+    "catalog": [
+     "checkMovieShowtimes",
+     "searchMovies_451"
+    ]
+   },
+   {
+    "full_sha": "84f9f54d261bba1fd95b6cf5c5b7d557f5cf6cf297b3c8cfde813fa6e5ec80e3",
+    "prompt_sha": "be7392d5c2fd565916629cb727be35cf79800c6c0c3d0034d005753876127417",
+    "label": [
+     "ANALYZE_SALES_DATA_535"
+    ],
+    "catalog": [
+     "CALCULATE_GAS_MILEAGE_3BD",
+     "CALCULATE_SHIPPING_BB0",
+     "ANALYZE_SALES_DATA_535",
+     "CAPTURE_SCREENSHOT_282",
+     "GET_BUS_SCHEDULE_434"
+    ]
+   },
+   {
+    "full_sha": "10c1109269e77f15604266519716a3fe1a441b24af3821c1f50961af8e1c7da1",
+    "prompt_sha": "82ca6ccd5a35fbfb5615769ecaf68d0053294769b58e5c7f5808ff78612fd2b1",
+    "label": [],
+    "catalog": [
+     "calculate_gas_mileage",
+     "calculate_shipping",
+     "capture_screenshot",
+     "analyze_sales_data",
+     "get_bus_schedule"
+    ]
+   }
+  ],
+  "fc_test_data.json": [
+   {
+    "full_sha": "9d0e903135780782ffac61d50b706f1a6b88d7a011bfe217dd6e1dfbdd53b95e",
+    "prompt_sha": "45f8637dd4f3e5c6b282da586c96e5839d6b76f9a352abd6cba9328e62da8f36",
+    "label": [
+     "UPDATE_CUSTOMER_PRONOUN",
+     "TOOL_AGENT_HANDOFF"
+    ],
+    "catalog": [
+     "UPDATE_CUSTOMER_PRONOUN",
+     "AGENT_CALCULATE_ALL_FEE",
+     "TOOL_AGENT_HANDOFF",
+     "TOOL_END_CALL"
+    ]
+   },
+   {
+    "full_sha": "f9456deb17f899e9e8d070bce0cd4b8b6969ba426e89eff43feb7305bba10b46",
+    "prompt_sha": "c40742ce108656ce8f41960aee3624b77c66335946b1d8a1909e908a74f95f06",
+    "label": [
+     "AGENT_CALCULATE_ALL_FEE"
+    ],
+    "catalog": [
+     "UPDATE_CUSTOMER_PRONOUN",
+     "AGENT_CALCULATE_ALL_FEE",
+     "TOOL_AGENT_HANDOFF",
+     "TOOL_END_CALL"
+    ]
+   },
+   {
+    "full_sha": "4446c098a5138e9797605c0d1c54400ef954810623cf368de9bb3ce4cccf92f6",
+    "prompt_sha": "37952f355cf741d197be73e3e72dbc1c9e305c8576b5983fc1c2a45bd93b3538",
+    "label": [
+     "TOOL_AGENT_HANDOFF"
+    ],
+    "catalog": [
+     "UPDATE_CUSTOMER_PRONOUN",
+     "AGENT_CALCULATE_ALL_FEE",
+     "TOOL_AGENT_HANDOFF",
+     "TOOL_END_CALL"
+    ]
+   },
+   {
+    "full_sha": "297fe4b3fd28f7ae23cf48799e1c3fd84ead4cca8f183ed87f3210620bad1dde",
+    "prompt_sha": "29a90857045befd6cd4be2809feb8bb28223f927b15ab7149100c66825a97700",
+    "label": [
+     "TOOL_END_CALL"
+    ],
+    "catalog": [
+     "UPDATE_CUSTOMER_PRONOUN",
+     "AGENT_CALCULATE_ALL_FEE",
+     "TOOL_AGENT_HANDOFF",
+     "TOOL_END_CALL"
+    ]
+   },
+   {
+    "full_sha": "e7bd86108bd1c0d0d9a136e17f3d9658331d81f823a0d5aa244093c8351f6998",
+    "prompt_sha": "f4a25218379050e057968f598f3813aa9b0ad15e3c584899eeef161109667040",
+    "label": [],
+    "catalog": [
+     "UPDATE_CUSTOMER_PRONOUN",
+     "AGENT_CALCULATE_ALL_FEE",
+     "TOOL_AGENT_HANDOFF",
+     "TOOL_END_CALL"
+    ]
+   },
+   {
+    "full_sha": "068c9862f1afeb19c02672afee11e84fa3fdaca3991bd03369cc9dfdf4011933",
+    "prompt_sha": "62560f1ef2698bd08cf4a2b2fe54743f502742867b354f4ba4663c3d1cbb84af",
+    "label": [
+     "UPDATE_CUSTOMER_PRONOUN"
+    ],
+    "catalog": [
+     "UPDATE_CUSTOMER_PRONOUN",
+     "AGENT_CALCULATE_ALL_FEE",
+     "TOOL_AGENT_HANDOFF",
+     "TOOL_END_CALL"
+    ]
+   },
+   {
+    "full_sha": "c8e57396ccb80b54df32a746e6f1b74fa6c6c2d05c9df2ad96ba952d6114cd01",
+    "prompt_sha": "8cc3aea9f4df1daaf8f636be3ce4791d4a08a93f60c5b8159fe7eff001817a7e",
+    "label": [
+     "AGENT_CALCULATE_ALL_FEE"
+    ],
+    "catalog": [
+     "UPDATE_CUSTOMER_PRONOUN",
+     "AGENT_CALCULATE_ALL_FEE",
+     "TOOL_AGENT_HANDOFF",
+     "TOOL_END_CALL"
+    ]
+   },
+   {
+    "full_sha": "78413cf042f4b563307ccc4c33f072873f2e2793a5c507a0f75cb5be7edc48ef",
+    "prompt_sha": "23cd24dd84c3cae10b3b2c0710dc0b2e258be04a1017fbe6b0e15d2b4dd7d4d5",
+    "label": [
+     "TOOL_AGENT_HANDOFF"
+    ],
+    "catalog": [
+     "UPDATE_CUSTOMER_PRONOUN",
+     "AGENT_CALCULATE_ALL_FEE",
+     "TOOL_AGENT_HANDOFF",
+     "TOOL_END_CALL"
+    ]
+   },
+   {
+    "full_sha": "ed05d6d0e73fa49668b96fe7bee9462e648084e17130b0626e8999d06dff2950",
+    "prompt_sha": "b7331a79ee161166d8efd162ba7150a5adcd08144ebb9e1b635f55e6df4264a1",
+    "label": [
+     "TOOL_END_CALL"
+    ],
+    "catalog": [
+     "UPDATE_CUSTOMER_PRONOUN",
+     "AGENT_CALCULATE_ALL_FEE",
+     "TOOL_AGENT_HANDOFF",
+     "TOOL_END_CALL"
+    ]
+   },
+   {
+    "full_sha": "ad58f3046370ddb9898592db3d559a450cdd97dbb68b625e1a1d3b8df95f6993",
+    "prompt_sha": "a629e85b4c3e5261e48817d7193164cbe694f7487f11d5c97ad804b8456395ff",
+    "label": [],
+    "catalog": [
+     "UPDATE_CUSTOMER_PRONOUN",
+     "AGENT_CALCULATE_ALL_FEE",
+     "TOOL_AGENT_HANDOFF",
+     "TOOL_END_CALL"
+    ]
+   },
+   {
+    "full_sha": "59a1a712ef1d672fb4d1a9c3236c47283e4e1d2e2311854be6b3bb4ef65ad538",
+    "prompt_sha": "1cf100df63220f11a95bd9d8c6b8d10df78104e295eb040d9ba7f731165198f8",
+    "label": [
+     "UPDATE_CUSTOMER_PRONOUN"
+    ],
+    "catalog": [
+     "UPDATE_CUSTOMER_PRONOUN",
+     "AGENT_CALCULATE_ALL_FEE",
+     "TOOL_AGENT_HANDOFF",
+     "TOOL_END_CALL"
+    ]
+   },
+   {
+    "full_sha": "61a1305afe06547d995d412328393112dc4eae4e4057beb1ea220e8b6b08b2bb",
+    "prompt_sha": "4e123a7ca712117e393f39d8a72f7dbf41e3189d1dc442bb096b4bf3775dd056",
+    "label": [
+     "AGENT_CALCULATE_ALL_FEE"
+    ],
+    "catalog": [
+     "UPDATE_CUSTOMER_PRONOUN",
+     "AGENT_CALCULATE_ALL_FEE",
+     "TOOL_AGENT_HANDOFF",
+     "TOOL_END_CALL"
+    ]
+   },
+   {
+    "full_sha": "f0c982b72348668c40137feed83310018a5cda48e8da5c6e1b975e187551731d",
+    "prompt_sha": "65251dbac6bd36a2ab714ff9518b4bc999abb0a7eef4918bc35859e620542c98",
+    "label": [
+     "UPDATE_CUSTOMER_PRONOUN"
+    ],
+    "catalog": [
+     "UPDATE_CUSTOMER_PRONOUN",
+     "AGENT_CALCULATE_ALL_FEE",
+     "TOOL_AGENT_HANDOFF",
+     "TOOL_END_CALL"
+    ]
+   },
+   {
+    "full_sha": "60db957c1103d03873f903663229fa827cd6b92c1b5c62603e4b292cc46f46e3",
+    "prompt_sha": "e911b4ba3ad676b05a4342a8dfd2d46202a8fd9e6ac364f5433b7f4e6be9f162",
+    "label": [
+     "TOOL_END_CALL"
+    ],
+    "catalog": [
+     "UPDATE_CUSTOMER_PRONOUN",
+     "AGENT_CALCULATE_ALL_FEE",
+     "TOOL_AGENT_HANDOFF",
+     "TOOL_END_CALL"
+    ]
+   },
+   {
+    "full_sha": "015f8f8cdc6dac9965857b8ff48283fb7dfa80e79a3e2786b736dfe3158508b6",
+    "prompt_sha": "e1915fde4c7e20fb19ad9412322efbd40769643d897702cc35574825c5342285",
+    "label": [
+     "UPDATE_CUSTOMER_PRONOUN"
+    ],
+    "catalog": [
+     "UPDATE_CUSTOMER_PRONOUN",
+     "AGENT_CALCULATE_ALL_FEE",
+     "TOOL_AGENT_HANDOFF",
+     "TOOL_END_CALL"
+    ]
+   },
+   {
+    "full_sha": "d396b4a80e73d7bf4a0f7b4498dc9667679ec678e799e422415182c67801ba19",
+    "prompt_sha": "643c3e7db88dd255ac9c0d88331636fcee1a3f213af44337d90153f477a8defe",
+    "label": [],
+    "catalog": [
+     "UPDATE_CUSTOMER_PRONOUN",
+     "AGENT_CALCULATE_ALL_FEE",
+     "TOOL_AGENT_HANDOFF",
+     "TOOL_END_CALL"
+    ]
+   },
+   {
+    "full_sha": "53c0dcb996531c0f31a0b4a6022ddb11587f901c1194c22c6a4ed0bd48e31ee7",
+    "prompt_sha": "06c08f1478a9db54af906375306fad79aecc58dfb514fb2702b61c8eb4f8de1e",
+    "label": [
+     "UPDATE_CUSTOMER_PRONOUN"
+    ],
+    "catalog": [
+     "UPDATE_CUSTOMER_PRONOUN",
+     "AGENT_CALCULATE_ALL_FEE",
+     "TOOL_AGENT_HANDOFF",
+     "TOOL_END_CALL"
+    ]
+   },
+   {
+    "full_sha": "c52c857656dbcb3cd71b1b9c920a1c76ee4b3f2a5f77cfcc3813d30fa4c3d2c8",
+    "prompt_sha": "d6308e59188e1c15710c52ebba6808d06efd4e2550d7c12a2cc612090b79aa7e",
+    "label": [
+     "AGENT_CALCULATE_ALL_FEE"
+    ],
+    "catalog": [
+     "UPDATE_CUSTOMER_PRONOUN",
+     "AGENT_CALCULATE_ALL_FEE",
+     "TOOL_AGENT_HANDOFF",
+     "TOOL_END_CALL"
+    ]
+   },
+   {
+    "full_sha": "bb9fe3dfa6eab45a248b3e1015203462554281ead06f413fd4d9f8a19c39d417",
+    "prompt_sha": "98bd0480181c869b5143621baaac91e6b1532d5d888706c7b66b2fcb82f82cef",
+    "label": [
+     "TOOL_AGENT_HANDOFF"
+    ],
+    "catalog": [
+     "UPDATE_CUSTOMER_PRONOUN",
+     "AGENT_CALCULATE_ALL_FEE",
+     "TOOL_AGENT_HANDOFF",
+     "TOOL_END_CALL"
+    ]
+   },
+   {
+    "full_sha": "fb546bbbfe4ee41f504c6d2a24b4f00994870ba969b72759aa6543a4055159f0",
+    "prompt_sha": "9b5ff490da19fefbbc8fa87f502b47f89c40007193bb5b44a8b634126b661ca0",
+    "label": [
+     "TOOL_END_CALL"
+    ],
+    "catalog": [
+     "UPDATE_CUSTOMER_PRONOUN",
+     "AGENT_CALCULATE_ALL_FEE",
+     "TOOL_AGENT_HANDOFF",
+     "TOOL_END_CALL"
+    ]
+   },
+   {
+    "full_sha": "0de8f05f37a0c25bb7fee976671d6b0f5545182719fc057365567de07b8d0c5e",
+    "prompt_sha": "1d6bf34d0c016ada2f30bf0311714ac08cf411a17a0385b5a447fc87dc828614",
+    "label": [],
+    "catalog": [
+     "UPDATE_CUSTOMER_PRONOUN",
+     "AGENT_CALCULATE_ALL_FEE",
+     "TOOL_AGENT_HANDOFF",
+     "TOOL_END_CALL"
+    ]
+   },
+   {
+    "full_sha": "1ed7e128a097c2ad61355a182b376dc930bf556a02cee331960ee2e45164918b",
+    "prompt_sha": "fdcb1654e92bd7942aa51719f91d7ef2497f5c93e70090c0c042181ebe6908ce",
+    "label": [
+     "UPDATE_CUSTOMER_PRONOUN"
+    ],
+    "catalog": [
+     "UPDATE_CUSTOMER_PRONOUN",
+     "AGENT_CALCULATE_ALL_FEE",
+     "TOOL_AGENT_HANDOFF",
+     "TOOL_END_CALL"
+    ]
+   },
+   {
+    "full_sha": "dd65dd6eed144d24150f44291de6bb84f24c7e45131329b6a2bb1a891e383abb",
+    "prompt_sha": "2d059e8505bd1b3ec0fed65ff5f201073bc49019f79734b83612ed2fe4857559",
+    "label": [
+     "AGENT_CALCULATE_ALL_FEE"
+    ],
+    "catalog": [
+     "UPDATE_CUSTOMER_PRONOUN",
+     "AGENT_CALCULATE_ALL_FEE",
+     "TOOL_AGENT_HANDOFF",
+     "TOOL_END_CALL"
+    ]
+   },
+   {
+    "full_sha": "c0878157163e17ae3f6d351ed3831ee30778be0ee7828e476b7656cd77ac64aa",
+    "prompt_sha": "a1d70f2bfb9ccce5b58aba899b08629931a917880d7e21541a5a1335ba10b9d0",
+    "label": [
+     "TOOL_AGENT_HANDOFF"
+    ],
+    "catalog": [
+     "UPDATE_CUSTOMER_PRONOUN",
+     "AGENT_CALCULATE_ALL_FEE",
+     "TOOL_AGENT_HANDOFF",
+     "TOOL_END_CALL"
+    ]
+   },
+   {
+    "full_sha": "70c790d8ddf10543dad44517e7abd8ce26a015447a0717e245f43196870397c8",
+    "prompt_sha": "7577dd93a8d7931e32e61e11e822ed55b486142b3e14a00590e0bea7e41fea44",
+    "label": [
+     "TOOL_END_CALL"
+    ],
+    "catalog": [
+     "UPDATE_CUSTOMER_PRONOUN",
+     "AGENT_CALCULATE_ALL_FEE",
+     "TOOL_AGENT_HANDOFF",
+     "TOOL_END_CALL"
+    ]
+   },
+   {
+    "full_sha": "d98a189743762349b444d767b024ebbbdf911fba5de9182c5bb65a91bb105047",
+    "prompt_sha": "2ecd54decd6d6cbc2e9babbf920dbe9a93c2474dcd8c94764c2825ac21cc6e56",
+    "label": [],
+    "catalog": [
+     "UPDATE_CUSTOMER_PRONOUN",
+     "AGENT_CALCULATE_ALL_FEE",
+     "TOOL_AGENT_HANDOFF",
+     "TOOL_END_CALL"
+    ]
+   },
+   {
+    "full_sha": "54352e339650e8c1f9c6726a35f39720018d081a46576e08a172c47dcb1f4a5f",
+    "prompt_sha": "fd63c45d84bc117675f81e31ff7d239aa2f576299e454611e449a5bbc5cf4a5a",
+    "label": [
+     "UPDATE_CUSTOMER_PRONOUN"
+    ],
+    "catalog": [
+     "UPDATE_CUSTOMER_PRONOUN",
+     "AGENT_CALCULATE_ALL_FEE",
+     "TOOL_AGENT_HANDOFF",
+     "TOOL_END_CALL"
+    ]
+   },
+   {
+    "full_sha": "ab946becfd8d633f5f4608f62ce5b52aa69dd52122d7e38c97d8bef070bec8af",
+    "prompt_sha": "714a47773f6a20ba08499af30037162d02a839171580f354b167c4ca60708410",
+    "label": [
+     "AGENT_CALCULATE_ALL_FEE"
+    ],
+    "catalog": [
+     "UPDATE_CUSTOMER_PRONOUN",
+     "AGENT_CALCULATE_ALL_FEE",
+     "TOOL_AGENT_HANDOFF",
+     "TOOL_END_CALL"
+    ]
+   },
+   {
+    "full_sha": "88616c455bc0c6011607cc3cb4102c512f1ff901d3847e5f9f3cdcbf44558356",
+    "prompt_sha": "d9072ae7b4df3a9e5b6d0cd14ed61ee978e8d666966d06f0a5481d49ba622776",
+    "label": [
+     "TOOL_AGENT_HANDOFF"
+    ],
+    "catalog": [
+     "UPDATE_CUSTOMER_PRONOUN",
+     "AGENT_CALCULATE_ALL_FEE",
+     "TOOL_AGENT_HANDOFF",
+     "TOOL_END_CALL"
+    ]
+   },
+   {
+    "full_sha": "230331640f6f6de0ed5f94f65f07552b1d4e2fac44ce6e5e479bfc9ac9c45a73",
+    "prompt_sha": "7dda464ec2d1e6993657e405df3d7591f01b2f753e5078cd00a537f39cbf673d",
+    "label": [
+     "TOOL_END_CALL"
+    ],
+    "catalog": [
+     "UPDATE_CUSTOMER_PRONOUN",
+     "AGENT_CALCULATE_ALL_FEE",
+     "TOOL_AGENT_HANDOFF",
+     "TOOL_END_CALL"
+    ]
+   },
+   {
+    "full_sha": "b4b8d9db56ffc803500b18adae0e2e69c0b048efdd0f2041d1681e00784d442c",
+    "prompt_sha": "3946f72369bda2b0c2bbf4ab17a3cbeb3d9b138b837c68b85be187193b445b00",
+    "label": [],
+    "catalog": [
+     "UPDATE_CUSTOMER_PRONOUN",
+     "AGENT_CALCULATE_ALL_FEE",
+     "TOOL_AGENT_HANDOFF",
+     "TOOL_END_CALL"
+    ]
+   },
+   {
+    "full_sha": "7361ce946a3ef058ccb186bd97446cfdb699c1b418dace8b23b87affd332e413",
+    "prompt_sha": "780d0329db18f97def110c512d9f91b12044024cbcd33068fe2708c8639be7b3",
+    "label": [
+     "UPDATE_CUSTOMER_PRONOUN"
+    ],
+    "catalog": [
+     "UPDATE_CUSTOMER_PRONOUN",
+     "AGENT_CALCULATE_ALL_FEE",
+     "TOOL_AGENT_HANDOFF",
+     "TOOL_END_CALL"
+    ]
+   },
+   {
+    "full_sha": "3261f10447898fb1ba7de1cd63d312baad743bc4f984e8d6d67983679fcfda3a",
+    "prompt_sha": "bccedfb275314007776526e4896e31ef41e3563d2120dd0881b453e6332b134e",
+    "label": [
+     "AGENT_CALCULATE_ALL_FEE"
+    ],
+    "catalog": [
+     "UPDATE_CUSTOMER_PRONOUN",
+     "AGENT_CALCULATE_ALL_FEE",
+     "TOOL_AGENT_HANDOFF",
+     "TOOL_END_CALL"
+    ]
+   },
+   {
+    "full_sha": "55af4d785a8ba11507e8f38a9b890797bc8c536b4c4fe69212ccbe207146f0d0",
+    "prompt_sha": "a1377a204da0fd58278a9409388e09c194d7623173454ddcfd7574fa9e31dc50",
+    "label": [
+     "TOOL_AGENT_HANDOFF"
+    ],
+    "catalog": [
+     "UPDATE_CUSTOMER_PRONOUN",
+     "AGENT_CALCULATE_ALL_FEE",
+     "TOOL_AGENT_HANDOFF",
+     "TOOL_END_CALL"
+    ]
+   },
+   {
+    "full_sha": "9bc81fa2c63f9936d918505e058b628ae58e980fd133231fd404c553545db930",
+    "prompt_sha": "7163333db44202115f576b32ffd6fcd0947ae073d4d44b945481fa3c07f3608c",
+    "label": [
+     "TOOL_END_CALL"
+    ],
+    "catalog": [
+     "UPDATE_CUSTOMER_PRONOUN",
+     "AGENT_CALCULATE_ALL_FEE",
+     "TOOL_AGENT_HANDOFF",
+     "TOOL_END_CALL"
+    ]
+   },
+   {
+    "full_sha": "6f79a4768d646f94bc706e9cc549c1a8757dca7b7038bff8a318459bd5481ef2",
+    "prompt_sha": "aa830741b4425dacc8b2901bccc46fdcbec4386c4ff6f85279144b85d0f7cb65",
+    "label": [],
+    "catalog": [
+     "UPDATE_CUSTOMER_PRONOUN",
+     "AGENT_CALCULATE_ALL_FEE",
+     "TOOL_AGENT_HANDOFF",
+     "TOOL_END_CALL"
+    ]
+   },
+   {
+    "full_sha": "ecd9db32dec5e8cf46d473be8ae28dfe648526175888d9b94664304c908b9b94",
+    "prompt_sha": "14c6f2d4f74731b5e0bd53d52a84afcae5c649b16d1304da3baed757de8225ec",
+    "label": [
+     "UPDATE_CUSTOMER_PRONOUN"
+    ],
+    "catalog": [
+     "UPDATE_CUSTOMER_PRONOUN",
+     "AGENT_CALCULATE_ALL_FEE",
+     "TOOL_AGENT_HANDOFF",
+     "TOOL_END_CALL"
+    ]
+   },
+   {
+    "full_sha": "ffa8d8ff12896a2b19ade4fa2f17d76a9b846e5d47cb24364272a38a275f18c0",
+    "prompt_sha": "0a66daf0a3678e1d055bcb19bf94c9024af0703fa26af2f98bde6ee37904a680",
+    "label": [
+     "AGENT_CALCULATE_ALL_FEE"
+    ],
+    "catalog": [
+     "UPDATE_CUSTOMER_PRONOUN",
+     "AGENT_CALCULATE_ALL_FEE",
+     "TOOL_AGENT_HANDOFF",
+     "TOOL_END_CALL"
+    ]
+   },
+   {
+    "full_sha": "97a5d4063d036006cb484afae1a7878c13d85e4a133323000c5a0ec878f2fdd2",
+    "prompt_sha": "ef47492c9d2787588c92881d6dd5a689df57c156ac0da45540d91951c9f22a03",
+    "label": [
+     "TOOL_AGENT_HANDOFF"
+    ],
+    "catalog": [
+     "UPDATE_CUSTOMER_PRONOUN",
+     "AGENT_CALCULATE_ALL_FEE",
+     "TOOL_AGENT_HANDOFF",
+     "TOOL_END_CALL"
+    ]
+   },
+   {
+    "full_sha": "3a370524c59f2bbd8010ab65a26a6b45554ec11e0bbd24022e116fe17b09e460",
+    "prompt_sha": "4610b6c28cc6ffe3380bfd9a6e3bcd23410f61bd4274e00fde1e9c86fc4aef3e",
+    "label": [
+     "TOOL_END_CALL"
+    ],
+    "catalog": [
+     "UPDATE_CUSTOMER_PRONOUN",
+     "AGENT_CALCULATE_ALL_FEE",
+     "TOOL_AGENT_HANDOFF",
+     "TOOL_END_CALL"
+    ]
+   },
+   {
+    "full_sha": "e8ed5b262b80ce5743309a4360921e3bc0c6ca2a90c212dec4c94326bf347ec6",
+    "prompt_sha": "14e1a753e81a22b33385931030916be41f381a9c09498316e063a2d33f5e4ff6",
+    "label": [
+     "TOOL_END_CALL"
+    ],
+    "catalog": [
+     "UPDATE_CUSTOMER_PRONOUN",
+     "AGENT_CALCULATE_ALL_FEE",
+     "TOOL_AGENT_HANDOFF",
+     "TOOL_END_CALL"
+    ]
+   },
+   {
+    "full_sha": "d207e9814cd0b6672d98e654109c8a6cfe7868d613456c0fd29e9637dc82b591",
+    "prompt_sha": "1c3b3eaac0127820627ed35c25f18dc40a2a4c5014914e996617d1cb9d8f4f31",
+    "label": [
+     "UPDATE_CUSTOMER_PRONOUN"
+    ],
+    "catalog": [
+     "UPDATE_CUSTOMER_PRONOUN",
+     "AGENT_CALCULATE_ALL_FEE",
+     "TOOL_AGENT_HANDOFF",
+     "TOOL_END_CALL"
+    ]
+   },
+   {
+    "full_sha": "e39d71a8a758c75f148af5b472407781467362dab95f1e029f912fe84ebc4241",
+    "prompt_sha": "708e1aa15f03955e6984d4a37cc5d668bf91735747b90ddb19e235a88097b3b4",
+    "label": [
+     "AGENT_CALCULATE_ALL_FEE"
+    ],
+    "catalog": [
+     "UPDATE_CUSTOMER_PRONOUN",
+     "AGENT_CALCULATE_ALL_FEE",
+     "TOOL_AGENT_HANDOFF",
+     "TOOL_END_CALL"
+    ]
+   },
+   {
+    "full_sha": "e743627950c488c5333e9accff32a9d0381f6f6e854978f4468d6723d9204f1a",
+    "prompt_sha": "03f8793249897b9770858b63b7eecd02351a2cce15cd7eb00e1462702a844e78",
+    "label": [
+     "TOOL_AGENT_HANDOFF"
+    ],
+    "catalog": [
+     "UPDATE_CUSTOMER_PRONOUN",
+     "AGENT_CALCULATE_ALL_FEE",
+     "TOOL_AGENT_HANDOFF",
+     "TOOL_END_CALL"
+    ]
+   },
+   {
+    "full_sha": "11f174473f8fdf8a8e1dc3f56bc018a35ac6aac0ce67add5a79e7c2c3a5007dc",
+    "prompt_sha": "d8ce8ebd9028ad3884c6b24cd2bd3c9f74fd32b2bf09bd59fb65b4cf7149ec12",
+    "label": [
+     "TOOL_END_CALL"
+    ],
+    "catalog": [
+     "UPDATE_CUSTOMER_PRONOUN",
+     "AGENT_CALCULATE_ALL_FEE",
+     "TOOL_AGENT_HANDOFF",
+     "TOOL_END_CALL"
+    ]
+   },
+   {
+    "full_sha": "c557f7d14992f84f38894efcd4023fd375badc1f34579d92b865c22777b87696",
+    "prompt_sha": "0f819548c8a368c41162c86a491327df11a32bea6441d4950d473d0a050bbe1e",
+    "label": [],
+    "catalog": [
+     "UPDATE_CUSTOMER_PRONOUN",
+     "AGENT_CALCULATE_ALL_FEE",
+     "TOOL_AGENT_HANDOFF",
+     "TOOL_END_CALL"
+    ]
+   },
+   {
+    "full_sha": "ef61d3293aa1ad22dd9f9abe7fa59775a07700e922c1dd0395ef92de9582f625",
+    "prompt_sha": "524f72b1e7ff243c956e022f23992faab58709ca31199a33cceaed1b23c26c21",
+    "label": [
+     "UPDATE_CUSTOMER_PRONOUN"
+    ],
+    "catalog": [
+     "UPDATE_CUSTOMER_PRONOUN",
+     "AGENT_CALCULATE_ALL_FEE",
+     "TOOL_AGENT_HANDOFF",
+     "TOOL_END_CALL"
+    ]
+   },
+   {
+    "full_sha": "6a85e73311ed9d1d01dad11b75d0fa6b90038ccb52a5806f1681f8828772bb1a",
+    "prompt_sha": "485b0b3585d6a98533b99a6271a1a822136fa28cd4aadbfeb450bf1071d15786",
+    "label": [
+     "AGENT_CALCULATE_ALL_FEE"
+    ],
+    "catalog": [
+     "UPDATE_CUSTOMER_PRONOUN",
+     "AGENT_CALCULATE_ALL_FEE",
+     "TOOL_AGENT_HANDOFF",
+     "TOOL_END_CALL"
+    ]
+   },
+   {
+    "full_sha": "b79be8e7991c567e6fb888b7767f0a14f31378e599e0a9ca28f4e569ceaae0f6",
+    "prompt_sha": "4c34a0c8282b167f22a0028d600c57e63d709c717dc269b474bc77d6491ffee1",
+    "label": [
+     "TOOL_AGENT_HANDOFF"
+    ],
+    "catalog": [
+     "UPDATE_CUSTOMER_PRONOUN",
+     "AGENT_CALCULATE_ALL_FEE",
+     "TOOL_AGENT_HANDOFF",
+     "TOOL_END_CALL"
+    ]
+   },
+   {
+    "full_sha": "1469f82d8390e5bc08c1b908750ec6cc294ed3699e97f1a83c6428a8aa3de755",
+    "prompt_sha": "81fc4d7316616ba54e5f32660b265be6b5565337494bcb2fe48c8bbfd1d279e1",
+    "label": [],
+    "catalog": [
+     "UPDATE_CUSTOMER_PRONOUN",
+     "AGENT_CALCULATE_ALL_FEE",
+     "TOOL_AGENT_HANDOFF",
+     "TOOL_END_CALL"
+    ]
+   },
+   {
+    "full_sha": "6f41979a8238714af358f99e57a8f0b88e752d8c9dfc4580da6441f5c9f408a1",
+    "prompt_sha": "f8bbe753312e8602ec352dcdbd207128fab2cd6847300200c2f21c9b966b6d58",
+    "label": [
+     "TOOL_END_CALL"
+    ],
+    "catalog": [
+     "UPDATE_CUSTOMER_PRONOUN",
+     "AGENT_CALCULATE_ALL_FEE",
+     "TOOL_AGENT_HANDOFF",
+     "TOOL_END_CALL"
+    ]
+   },
+   {
+    "full_sha": "21930b69c58a715bb81056448b6cb39f29ffa8dae0d0f049251dd205b99d6036",
+    "prompt_sha": "95dc343e16302f6d356784117ea4a339ea28ffac3e1bbd3f89d051006ca1ff63",
+    "label": [
+     "AGENT_CALCULATE_ALL_FEE"
+    ],
+    "catalog": [
+     "UPDATE_CUSTOMER_PRONOUN",
+     "AGENT_CALCULATE_ALL_FEE",
+     "TOOL_AGENT_HANDOFF",
+     "TOOL_END_CALL"
+    ]
+   },
+   {
+    "full_sha": "8b589be3ddfc08d66ab647e08e38f6124225618dbe9e801061ae637b2082fe8a",
+    "prompt_sha": "be7275f04261b577d52db302b417f4a797c2fa1cd57c764c35c76ec642d38d4b",
+    "label": [
+     "UPDATE_CUSTOMER_PRONOUN"
+    ],
+    "catalog": [
+     "UPDATE_CUSTOMER_PRONOUN",
+     "AGENT_CALCULATE_ALL_FEE",
+     "TOOL_AGENT_HANDOFF",
+     "TOOL_END_CALL"
+    ]
+   },
+   {
+    "full_sha": "3dbe87cfc3cff9719ac2b36ac8baea1b4a465dd6413b163f5a44f838e20c5065",
+    "prompt_sha": "6bd98ffeb189f4513aa56f74c53919bc6e1b4738a901e7d57e39530c54857be5",
+    "label": [],
+    "catalog": [
+     "UPDATE_CUSTOMER_PRONOUN",
+     "AGENT_CALCULATE_ALL_FEE",
+     "TOOL_AGENT_HANDOFF",
+     "TOOL_END_CALL"
+    ]
+   },
+   {
+    "full_sha": "4f02cde9c00cc64065f124eb77f027a6043bceafd6acada4450d35b9263e132a",
+    "prompt_sha": "d1f3f7c393a3a594432484cbe052e82835486712148a3b7177b3695b7e1a3fd4",
+    "label": [
+     "TOOL_AGENT_HANDOFF"
+    ],
+    "catalog": [
+     "UPDATE_CUSTOMER_PRONOUN",
+     "AGENT_CALCULATE_ALL_FEE",
+     "TOOL_AGENT_HANDOFF",
+     "TOOL_END_CALL"
+    ]
+   },
+   {
+    "full_sha": "3187f9e7cc0d8f22eb99aecba7259cd9cdf5500a836f2b99685b77a2f80ad9d9",
+    "prompt_sha": "09bdd35447fb5921fcb46f58d5f0386314cc17396fa240b957217518f91772de",
+    "label": [],
+    "catalog": [
+     "UPDATE_CUSTOMER_PRONOUN",
+     "AGENT_CALCULATE_ALL_FEE",
+     "TOOL_AGENT_HANDOFF",
+     "TOOL_END_CALL"
+    ]
+   },
+   {
+    "full_sha": "43184e9c9cb9b5f3f0d0520e1e9c8dfe07043800233ce3e9522c7227a974dcc8",
+    "prompt_sha": "beb6ee6dccfb5fe6cb29812d05bcf394f271a59ae271a087b12ea5451d52b207",
+    "label": [
+     "AGENT_CALCULATE_ALL_FEE"
+    ],
+    "catalog": [
+     "UPDATE_CUSTOMER_PRONOUN",
+     "AGENT_CALCULATE_ALL_FEE",
+     "TOOL_AGENT_HANDOFF",
+     "TOOL_END_CALL"
+    ]
+   },
+   {
+    "full_sha": "6fbfa7581368a83e03ccd17cabe5d30e312731f5e6738463363f26387db9b7c6",
+    "prompt_sha": "0a5db6feff7f86db2eecd0289879dae471af0626ffd6a3c061de3f88f88918fd",
+    "label": [
+     "UPDATE_CUSTOMER_PRONOUN"
+    ],
+    "catalog": [
+     "UPDATE_CUSTOMER_PRONOUN",
+     "AGENT_CALCULATE_ALL_FEE",
+     "TOOL_AGENT_HANDOFF",
+     "TOOL_END_CALL"
+    ]
+   },
+   {
+    "full_sha": "4250e7524dfdd020ba19a26144d2a8a55b5c6cfdd1698f193939cf4222175598",
+    "prompt_sha": "0f6dcba6842f33ccb3bac88d77d822fa216d6c709058ba1e94d80c011d8b939e",
+    "label": [
+     "TOOL_END_CALL"
+    ],
+    "catalog": [
+     "UPDATE_CUSTOMER_PRONOUN",
+     "AGENT_CALCULATE_ALL_FEE",
+     "TOOL_AGENT_HANDOFF",
+     "TOOL_END_CALL"
+    ]
+   },
+   {
+    "full_sha": "2f74e58ba909169b8955175723e3c35552016b57b1a6c133a18e25f2d0255425",
+    "prompt_sha": "522642f5dcc190f98a1da0f4d1feb0727c76eecd65c06788bec13864ceb4b4bf",
+    "label": [
+     "TOOL_AGENT_HANDOFF"
+    ],
+    "catalog": [
+     "UPDATE_CUSTOMER_PRONOUN",
+     "AGENT_CALCULATE_ALL_FEE",
+     "TOOL_AGENT_HANDOFF",
+     "TOOL_END_CALL"
+    ]
+   }
+  ]
+ }
+}
