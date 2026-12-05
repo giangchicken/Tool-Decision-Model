@@ -10,3 +10,21 @@ docs/
 # Python build artifacts
 __pycache__/
 *.pyc
+
+*.7z
+# Endpoint configs carry API keys; never commit them
+configs/*.json
+.env
+
+# Training runs: checkpoints and logs
+runs/
+
+# Real conversations and rewritten real agents stay off GitHub
+generation_input/example_conversations/
+generation_input/domains/real/
+
+# Legacy pipeline: old generator (code mixed with generated data), validation results
+# and scratch data (all were untracked or under the ignored dataset/ before the move)
+legacy/fc_pipeline/generator/
+legacy/fc_pipeline/valid/
+legacy/scratch/

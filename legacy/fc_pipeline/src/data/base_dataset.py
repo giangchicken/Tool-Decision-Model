@@ -28,8 +28,10 @@ import json
 import sys
 from pathlib import Path
 
-ROOT = Path(__file__).resolve().parent.parent.parent
-DEFAULT_TRAIN = ROOT / "dataset" / "fc_train_final.json"
+# Repo root. This file moved to legacy/fc_pipeline/src/data/ on 2026-12-05; its data
+# moved to dataset/legacy_fc/.
+ROOT = Path(__file__).resolve().parents[4]
+DEFAULT_TRAIN = ROOT / "dataset" / "legacy_fc" / "fc_train_final.json"
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))  # so `from ops...` works as a script
 from ops import labels, split as split_ops, augment as augment_ops  # noqa: E402
@@ -181,7 +183,7 @@ if __name__ == "__main__":
         print(f"  {bucket:>3} tool(s): {v['count']:>6}  ({v['pct']:.2%})")
 
     # split parity: run on the same file ops/split.py's CLI uses and print its report
-    split_src = ROOT / "dataset" / "fc_training_dataset_1.json"
+    split_src = ROOT / "dataset" / "legacy_fc" / "fc_training_dataset_1.json"
     split_ds = BaseToolDataset(path=split_src)
     res = split_ds.split()
     print(f"\n=== split() report ({split_src.name}) ===")

@@ -99,7 +99,7 @@ def demo() -> None:
     print(f"[demo] stop_token_ids == {golden['stop_ids']} (eos + <turn|>) OK")
 
     for name, gold_rows in golden["files"].items():
-        rows = sample_records(len(gold_rows), ROOT / "dataset" / name)
+        rows = sample_records(len(gold_rows), ROOT / "dataset" / "legacy_fc" / name)
         assert len(rows) >= 50, f"{name}: need >=50 rows for parity, got {len(rows)}"
         for i, (r, g) in enumerate(zip(rows, gold_rows)):
             full, prompt, _ = ds.to_texts(r)
@@ -113,7 +113,7 @@ def demo() -> None:
         print(f"[demo] parity OK on {len(rows)} rows of {name} (to_texts / label_of / catalog vs golden)")
 
     # eyeball one row so a newbie can see what to_texts produces
-    r0 = sample_records(1, ROOT / "dataset" / "fc_train_final.json")[0]
+    r0 = sample_records(1, ROOT / "dataset" / "legacy_fc" / "fc_train_final.json")[0]
     full, prompt, asst = ds.to_texts(r0)
     print("\n[demo] sample row 0 of fc_train_final.json")
     print(f"  label   : {ds.label_of(r0)}")

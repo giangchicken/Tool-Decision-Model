@@ -1,0 +1,12 @@
+# LLM endpoint, converted from configs/Qwen3.6-27B.json on 2026-12-05.
+# The API key and base URL are not stored here: the client reads the environment
+# variables named in api_key_env and base_url_env (set them in .env, see .env.example).
+model: Qwen3.6-27B
+base_url_env: API_BASE_URL
+api_key_env: API_KEY
+temperature: 0
+top_p: 1.0
+max_concurrency: 10
+max_tokens: 4096
+enable_reason: false
+extra: {}

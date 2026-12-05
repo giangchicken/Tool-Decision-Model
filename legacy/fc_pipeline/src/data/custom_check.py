@@ -148,12 +148,12 @@ def _print_report(title: str, records: list[dict]) -> int:
 def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("--full", action="store_true",
-                    help="also run on the whole dataset/fc_train_final.json")
+                    help="also run on the whole dataset/legacy_fc/fc_train_final.json")
     args = ap.parse_args()
 
     _print_report("sample_records(3)", sample_records(3))
     if args.full:
-        path = ROOT / "dataset" / "fc_train_final.json"
+        path = ROOT / "dataset" / "legacy_fc" / "fc_train_final.json"
         data = json.loads(path.read_text(encoding="utf-8"))
         _print_report(path.name, data)
 
