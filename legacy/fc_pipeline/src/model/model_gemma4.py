@@ -36,6 +36,29 @@ class Gemma4ToolModel(BaseToolModel):
         from unsloth import FastVisionModel
         return FastVisionModel
 
+    def load_base_for_training(self, r: int = 8, lora_alpha: int = 16, lora_dropout: int = 0,
+                               chat_template: str = "gemma-4") -> "Gemma4ToolModel":
+        """Load BASE_MODEL_ID for FINE-TUNING (the training counterpart of load(), which is
+        inference-only). Unlike load() this: uses unsloth gradient checkpointing, installs the
+        gemma-4 chat template, attaches LoRA adapters, and does NOT call for_inference. Sets
+        model/processor/tok and attaches the tokenizer to the formatter. Returns self."""
+        from unsloth import get_chat_template
+        L = self.loader()
+        model, processor = L.from_pretrained(
+            self.formatter.BASE_MODEL_ID, load_in_4bit=True,
+            use_gradient_checkpointing="unsloth")
+        processor = get_chat_template(processor, chat_template)
+        model = L.get_peft_model(
+            model, finetune_vision_layers=False, finetune_language_layers=True,
+            finetune_attention_modules=True, finetune_mlp_modules=True,
+            r=r, lora_alpha=lora_alpha, lora_dropout=lora_dropout, bias="none",
+            random_state=3407, use_rslora=False, loftq_config=None, target_modules="all-linear")
+        self.model, self.processor, self.tok = model, processor, processor.tokenizer
+        if self.tok.pad_token_id is None:
+            self.tok.pad_token = self.tok.eos_token
+        self.formatter.attach_tokenizer(self.tok)
+        return self
+
 
 # Registry so callers never name a class directly (add a family = one entry here).
 MODEL_RUNNERS = {"gemma4": Gemma4ToolModel}

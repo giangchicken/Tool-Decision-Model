@@ -21,13 +21,19 @@ _PUNCT = set(".,?!:;\"'`()[]{}<>/\\|@#$%^&*_=+~…“”‘’—–-")
 
 
 def asr_violations(conversation: str) -> list[tuple[str, str]]:
-    """ASR-style rule check on U: turns — flag uppercase letters and punctuation."""
+    """ASR-style rule check on U: turns — flag uppercase letters and punctuation.
+
+    Exempts the ``<begin>`` control token (the voice-call start marker; 100% of the test set),
+    which is not ASR speech text and legitimately contains angle brackets.
+    """
     bad = []
     for line in conversation.split("\n"):
         s = line.strip()
         if not s.startswith("U:"):
             continue
         txt = s[2:].strip()
+        if txt == "<begin>":  # control token, not spoken text
+            continue
         if any(c.isupper() for c in txt):
             bad.append(("uppercase", txt[:60]))
         if any(c in _PUNCT for c in txt):

@@ -15,6 +15,9 @@ Run (from repo root):
   # generate-then-score (GPU) if the file is missing (Windows venv):
   ./.venv-win/Scripts/python.exe src/generate/eval.py --pred tmp/generate/test_gen_ckpt800.jsonl \
       --model checkpoint-800 --data dataset/fc_test_data.json
+  # evaluate on the fresh multi-tool test set (dataset/fc_multitool_test_500.json), GPU:
+  ./.venv-win/Scripts/python.exe src/generate/eval.py --pred tmp/generate/multitool_gen_ckpt800.jsonl \
+      --model checkpoint-800 --data dataset/fc_multitool_test_500.json
 """
 import os, sys, json, argparse, math
 from pathlib import Path
